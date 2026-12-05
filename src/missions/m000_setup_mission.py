@@ -62,7 +62,7 @@ class M000SetupMission(SetupMission):
                     # -- #2 --
                     # collect_drive(
                     #     collect_ir_set(
-                    #         drive_forward(calibration_distance_cm),
+                    #         drive_forward(self.calibration_distance_cm),
                     #         set_name="default",
                     #         sensors=[
                     #             Defs.front_left_ir_sensor,
